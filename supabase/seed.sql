@@ -1,0 +1,25 @@
+-- Sample seed data (optional)
+-- Replace 'YOUR_USER_ID' with an actual user UUID after signing up
+
+-- Example: Insert a test client
+-- INSERT INTO clients (user_id, name, email, phone, address, notes)
+-- VALUES (
+--   'YOUR_USER_ID',
+--   'John Smith',
+--   'john@example.com',
+--   '555-123-4567',
+--   '123 Main St, Toronto, ON',
+--   'Referred by website'
+-- );
+
+-- Example: Insert a test estimate
+-- INSERT INTO estimates (user_id, client_id, status, tax_rate, subtotal_cents, tax_cents, total_cents)
+-- VALUES (
+--   'YOUR_USER_ID',
+--   'CLIENT_ID_FROM_ABOVE',
+--   'draft',
+--   1300,
+--   100000,
+--   13000,
+--   113000
+-- );
